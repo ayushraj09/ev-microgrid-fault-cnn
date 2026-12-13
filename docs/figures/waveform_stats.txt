@@ -1,0 +1,7 @@
+condition                   VinvA_rms  VinvB_rms  VinvC_rms    Vpv_end    Vdc_end Vdc_ripple
+healthy                         71.76      71.70      71.87     108.02     181.51       1.56
+single_switch_open              61.43      70.78      70.68     107.99     181.91       4.66
+three_switch_open                0.08      52.55      52.53     107.40     181.97       3.62
+pv_rs_increase                  69.78      69.73      69.90      14.13     173.42       0.46
+pv_line_to_line_fault           69.55      69.50      69.66      29.32     173.42       0.46
+dclink_esr_degradation          70.09      70.06      70.20     108.68     177.36     283.62

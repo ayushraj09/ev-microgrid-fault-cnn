@@ -1,0 +1,6 @@
+healthy                    Vinv_filt_pk=  120.5  Vinv_raw_pk=  211.1  Vpv_end=  100.1  Vdc_end=  173.5  Vdc_ripple_pp=  1.09
+single_switch_open         Vinv_filt_pk=  119.2  Vinv_raw_pk=  212.6  Vpv_end=  100.3  Vdc_end=  179.0  Vdc_ripple_pp=  3.54
+three_switch_open          Vinv_filt_pk=   77.8  Vinv_raw_pk=  129.0  Vpv_end=  101.1  Vdc_end=  180.4  Vdc_ripple_pp=  2.84
+pv_rs_increase             Vinv_filt_pk=  120.8  Vinv_raw_pk=  211.6  Vpv_end=   62.6  Vdc_end=  173.5  Vdc_ripple_pp=  0.45
+pv_line_to_line_fault      Vinv_filt_pk=  120.5  Vinv_raw_pk=  211.1  Vpv_end=    0.1  Vdc_end=  173.5  Vdc_ripple_pp=  0.46
+dclink_esr_degradation     Vinv_filt_pk=  120.5  Vinv_raw_pk=  211.1  Vpv_end=  101.2  Vdc_end=  173.5  Vdc_ripple_pp= 10.70

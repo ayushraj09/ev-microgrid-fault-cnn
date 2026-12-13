@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# MATLAB / Simulink build cache and logs
+slprj/
+*.slxc
+*.asv
+generation_log.txt
+pilot_log.txt
+cnn_fault_classification/data/checkpoint.mat
+cnn_fault_classification/data/pilot/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+~$*

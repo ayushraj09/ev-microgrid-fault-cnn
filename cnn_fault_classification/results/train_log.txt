@@ -1,0 +1,86 @@
+Loading and windowing data ...
+  window length : 750 samples (0.3s @ 2500 Hz)
+  stride        : 375 samples (50% overlap)
+  runs          : {'train': 97, 'val': 21, 'test': 19}
+  windows       : {'train': 1552, 'val': 336, 'test': 304}
+  train class counts: {'healthy': 288, 'single_switch_open': 288, 'three_switch_open': 288, 'pv_rs_increase': 240, 'pv_line_to_line_fault': 240, 'dclink_esr_degradation': 208}
+
+Device: mps
+Trainable parameters: 168,838
+
+epoch   1/60  train 1.3408/47.74%   val 0.7399/79.46%  *
+epoch   2/60  train 0.6731/73.07%   val 0.5668/73.21%
+epoch   3/60  train 0.5304/76.80%   val 0.4452/79.46%
+epoch   4/60  train 0.4816/77.45%   val 0.4456/77.98%
+epoch   5/60  train 0.4735/78.29%   val 0.4294/78.87%
+epoch   6/60  train 0.4641/76.93%   val 0.4723/79.76%  *
+epoch   7/60  train 0.4925/77.00%   val 0.4712/78.87%
+epoch   8/60  train 0.4674/78.35%   val 0.4763/77.68%
+epoch   9/60  train 0.4568/78.61%   val 0.4320/77.98%
+epoch  10/60  train 0.4629/79.77%   val 0.4265/79.76%
+epoch  11/60  train 0.4987/78.54%   val 0.5191/73.81%
+epoch  12/60  train 0.4560/79.70%   val 0.4777/77.38%
+epoch  13/60  train 0.4362/79.77%   val 0.4203/79.76%
+epoch  14/60  train 0.4246/79.64%   val 0.4142/79.17%
+epoch  15/60  train 0.4154/79.90%   val 0.4062/77.68%
+epoch  16/60  train 0.4145/80.67%   val 0.3968/76.79%
+epoch  17/60  train 0.4159/80.61%   val 0.4004/78.27%
+epoch  18/60  train 0.4037/81.57%   val 0.3936/75.30%
+early stopping at epoch 18 (no val improvement for 12)
+
+Best validation accuracy: 79.76% (15s)
+
+CNN FAULT CLASSIFICATION RESULTS
+==========================================================
+
+Health Status               no. of samples    Accuracy (%)
+----------------------------------------------------------
+healthy                                 48         100.00
+single_switch_open                      48          81.25
+three_switch_open                       48         100.00
+pv_rs_increase                          48           2.08
+pv_line_to_line_fault                   64          79.69
+dclink_esr_degradation                  48          56.25
+----------------------------------------------------------
+OVERALL                                304          70.39
+
+Per-class precision / recall / F1
+----------------------------------------------------------
+                        precision    recall  f1-score   support
+
+               healthy     0.5053    1.0000    0.6713        48
+    single_switch_open     1.0000    0.8125    0.8966        48
+     three_switch_open     0.8421    1.0000    0.9143        48
+        pv_rs_increase     0.2500    0.0208    0.0385        48
+ pv_line_to_line_fault     0.6220    0.7969    0.6986        64
+dclink_esr_degradation     1.0000    0.5625    0.7200        48
+
+              accuracy                         0.7039       304
+             macro avg     0.7032    0.6988    0.6565       304
+          weighted avg     0.6989    0.7039    0.6588       304
+
+
+Run information
+----------------------------------------------------------
+{
+  "device": "mps",
+  "epochs_run": 18,
+  "best_val_acc": 0.7976190476190477,
+  "window_len": 750,
+  "stride": 375,
+  "fs_effective": 2500.0,
+  "runs": {
+    "train": 97,
+    "val": 21,
+    "test": 19
+  },
+  "windows": {
+    "train": 1552,
+    "val": 336,
+    "test": 304
+  },
+  "parameters": 168838
+}
+
+
+Artifacts written to /Users/ayushraj/Documents/Minor Project/EV_Charging_30112022/cnn_fault_classification/results
